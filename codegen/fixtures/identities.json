@@ -1,0 +1,31 @@
+{
+  "historical_caches": {
+    "P6": {
+      "cache_bytes": 9850863,
+      "cache_sha256": "5911bd5db11a3595ee67d60b25297694b01dad79805995dba59adf5bd24448d9",
+      "prefix_bytes": 2882,
+      "payload_bytes": 9847981,
+      "payload_sha256": "d388180b132faed3a09222beb19763103f073cd1e27a52cb57cb42b87fd028bf"
+    },
+    "P10": {
+      "cache_bytes": 9870805,
+      "cache_sha256": "1ca8abc8b1c770540e4eb10c4e1e43a5a1b2b9dccd41e39611abf3db502783df",
+      "prefix_bytes": 12654,
+      "payload_bytes": 9858151,
+      "payload_sha256": "c40b998c78812aaaa4ccbfa99d181bc47e78b134699db512217fa68190ff8c3d"
+    },
+    "P11": {
+      "cache_bytes": 9870805,
+      "cache_sha256": "22fac8b31cdd04f7efb8e7c49c8e219838382c9affb9232727f9702a06aea1e0",
+      "prefix_bytes": 12654,
+      "payload_bytes": 9858151,
+      "payload_sha256": "126b65c9fef58db7320685106d04f49cea557b06cf313d638017a934bba2629e"
+    }
+  },
+  "synthetic_fixture": {
+    "source_sha256": "ac27851fe0edc50bf07fc582490e7bb05aaf63d10fb4bf7312f7b821218a274b",
+    "four_stream_sha256": "0d7b33d72483f36f47a744b83737c20529c69c1bf55cb42879e8cc6f481d33d9",
+    "source_bytes": 9847981,
+    "four_stream_bytes": 9858151
+  }
+}

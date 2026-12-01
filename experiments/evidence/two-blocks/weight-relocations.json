@@ -1,0 +1,134 @@
+[
+  {
+    "core": 0,
+    "flow": 5,
+    "selector": 1,
+    "relative": 24,
+    "view": 15,
+    "buffer": 5,
+    "addend": 0,
+    "cache_mapping_offset": 15646,
+    "cache_view_offset": 22676
+  },
+  {
+    "core": 0,
+    "flow": 5,
+    "selector": 4,
+    "relative": 20,
+    "view": 22,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 15694,
+    "cache_view_offset": 23838
+  },
+  {
+    "core": 0,
+    "flow": 6,
+    "selector": 1,
+    "relative": 24,
+    "view": 14,
+    "buffer": 8,
+    "addend": 0,
+    "cache_mapping_offset": 15742,
+    "cache_view_offset": 22510
+  },
+  {
+    "core": 0,
+    "flow": 6,
+    "selector": 4,
+    "relative": 20,
+    "view": 27,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 15790,
+    "cache_view_offset": 24668
+  },
+  {
+    "core": 0,
+    "flow": 8,
+    "selector": 1,
+    "relative": 64,
+    "view": 22,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 15838,
+    "cache_view_offset": 23838
+  },
+  {
+    "core": 0,
+    "flow": 11,
+    "selector": 1,
+    "relative": 64,
+    "view": 27,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 16126,
+    "cache_view_offset": 24668
+  },
+  {
+    "core": 1,
+    "flow": 2,
+    "selector": 1,
+    "relative": 64,
+    "view": 22,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 16446,
+    "cache_view_offset": 23838
+  },
+  {
+    "core": 1,
+    "flow": 5,
+    "selector": 1,
+    "relative": 64,
+    "view": 27,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 16734,
+    "cache_view_offset": 24668
+  },
+  {
+    "core": 2,
+    "flow": 2,
+    "selector": 1,
+    "relative": 64,
+    "view": 27,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 17486,
+    "cache_view_offset": 24668
+  },
+  {
+    "core": 2,
+    "flow": 8,
+    "selector": 1,
+    "relative": 64,
+    "view": 22,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 18206,
+    "cache_view_offset": 23838
+  },
+  {
+    "core": 3,
+    "flow": 6,
+    "selector": 1,
+    "relative": 64,
+    "view": 22,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 18958,
+    "cache_view_offset": 23838
+  },
+  {
+    "core": 3,
+    "flow": 9,
+    "selector": 1,
+    "relative": 64,
+    "view": 27,
+    "buffer": 0,
+    "addend": 0,
+    "cache_mapping_offset": 19246,
+    "cache_view_offset": 24668
+  }
+]

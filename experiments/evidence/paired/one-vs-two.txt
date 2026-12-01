@@ -1,0 +1,137 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=pre role=out index=0 bytes=20971520 dims=1,1,4096,2560
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=gate role=in index=0 bytes=5242880 dims=1,10240,16,32
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=gate role=out index=0 bytes=5242880 dims=1,10240,16,32
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=tail role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=tail role=in index=1 bytes=20971520 dims=1,1,4096,2560
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=tail role=out index=0 bytes=5242880 dims=1,1,4096,640
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=tail role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=tail role=in index=1 bytes=20971520 dims=1,1,4096,2560
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=tail role=out index=0 bytes=5242880 dims=1,1,4096,640
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=-2 sample=0 arm=0 pre=14982692 gate=119053308 tail=20740231 wall=166892538 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=-2 sample=0 arm=1 pre=17222846 gate=124628308 tail=21626384 wall=165896385 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=-1 sample=0 arm=1 pre=14962384 gate=121475770 tail=21350692 wall=159258769 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=-1 sample=0 arm=0 pre=13641308 gate=118647077 tail=18456615 wall=151905539 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=0 sample=1 arm=0 pre=16698538 gate=125798693 tail=19049000 wall=163247384 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=0 sample=1 arm=1 pre=15211307 gate=129144616 tail=24990461 wall=172754770 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=1 sample=1 arm=1 pre=16494770 gate=129925230 tail=21501462 wall=169870769 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=1 sample=1 arm=0 pre=15226384 gate=130313616 tail=18844923 wall=166076308 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=2 sample=0 arm=0 pre=16243308 gate=141289307 tail=24247616 wall=184727077 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=2 sample=0 arm=1 pre=19423461 gate=135549462 tail=26091077 wall=183835076 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=3 sample=0 arm=1 pre=17417539 gate=134401538 tail=27250692 wall=181381770 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=3 sample=0 arm=0 pre=18467384 gate=131356923 tail=22863077 wall=175240000 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=4 sample=1 arm=0 pre=17869230 gate=129004000 tail=19638154 wall=170505231 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=4 sample=1 arm=1 pre=19880231 gate=125992923 tail=25213000 wall=173420615 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=5 sample=1 arm=1 pre=14244923 gate=134716307 tail=21096924 wall=171916000 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=5 sample=1 arm=0 pre=16787077 gate=130612077 tail=22774769 wall=172595615 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=6 sample=0 arm=0 pre=17175385 gate=130384615 tail=17715308 wall=168909770 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=6 sample=0 arm=1 pre=16992616 gate=142279384 tail=32929154 wall=196804923 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=7 sample=0 arm=1 pre=21438231 gate=152786077 tail=26425308 wall=204931692 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=7 sample=0 arm=0 pre=17660693 gate=134050769 tail=24719615 wall=179041462 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=8 sample=1 arm=0 pre=17993000 gate=142057769 tail=22924077 wall=185463461 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=8 sample=1 arm=1 pre=17925538 gate=141013539 tail=26909538 wall=189270770 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=9 sample=1 arm=1 pre=19906077 gate=142036077 tail=25983077 wall=192571692 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=9 sample=1 arm=0 pre=19242769 gate=144029231 tail=21950154 wall=190111462 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=10 sample=0 arm=0 pre=20110461 gate=141648385 tail=25529154 wall=190260076 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=10 sample=0 arm=1 pre=21201308 gate=137740231 tail=32541308 wall=194419692 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=11 sample=0 arm=1 pre=20208923 gate=148188000 tail=32476077 wall=204210769 different=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+PAIRED round=11 sample=0 arm=0 pre=20061924 gate=136745538 tail=22172308 wall=181669231 different=0
+EXIT 0

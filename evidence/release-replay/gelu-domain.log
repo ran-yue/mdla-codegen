@@ -1,0 +1,33 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a.restore(&m,&c,cache,n) rc=0
+API a.inSize(c,0,&padded) rc=0
+API a.inDims(c,0,dims) rc=0
+PORT 0 5242880 1 10240 16 32
+API a.outSize(c,0,&padded) rc=0
+API a.outDims(c,0,dims) rc=0
+PORT 1 5242880 1 10240 16 32
+API a.exec(c,&e) rc=0
+API a.input(e,0,0,input,sz) rc=0
+API a.output(e,0,0,result,sz) rc=0
+API a.compute(e) rc=0
+TILE_AUDIT distinct_finite_inputs=63488 total_elements_checked=2621440
+DOMAIN order=0 elements=63488 mismatches=0 first=0000 got=0000 want=0000 computes_ns=29056692
+API a.exec(c,&e) rc=0
+API a.input(e,0,0,input,sz) rc=0
+API a.output(e,0,0,result,sz) rc=0
+API a.compute(e) rc=0
+TILE_AUDIT distinct_finite_inputs=63488 total_elements_checked=2621440
+DOMAIN order=1 elements=63488 mismatches=0 first=0000 got=0000 want=0000 computes_ns=28075077
+EXIT 0

@@ -1,0 +1,73 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a.model(&m) rc=0
+API a.op(m,86,3,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,86,3,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,86,3,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,86,3,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,3,7,inputs,1,&y) rc=0
+API a.op(m,2,flows+1,outputs,1,&startop) rc=0
+API a.io(m,1,&first,1,&startop) rc=0
+API a.finish(m) rc=0
+API a.support(m,&a.device,1,support) rc=0
+SUPPORT 0 1
+SUPPORT 1 1
+SUPPORT 2 1
+SUPPORT 3 1
+SUPPORT 4 1
+SUPPORT 5 1
+SUPPORT 6 1
+SUPPORT 7 1
+SUPPORT 8 1
+SUPPORT 9 1
+SUPPORT 10 1
+SUPPORT 11 1
+SUPPORT 12 1
+SUPPORT 13 1
+SUPPORT 14 1
+SUPPORT 15 1
+SUPPORT 16 1
+SUPPORT 17 1
+SUPPORT 18 1
+SUPPORT 19 1
+SUPPORT 20 1
+SUPPORT 21 1
+SUPPORT 22 1
+SUPPORT 23 1
+SUPPORT 24 1
+API a.compile(m,&a.device,1,&c) rc=0
+API a.pref(c,1) rc=0
+API a.optstring(c,"--gno=SMP --num-mdla=4") rc=0
+API a.compileFinish(c) rc=0
+API a.inSize(c,0,&padded) rc=0
+API a.inDims(c,0,dims) rc=0
+PORT 0 5242880 1 10240 16 32
+API a.outSize(c,0,&padded) rc=0
+API a.outDims(c,0,dims) rc=0
+PORT 1 5242880 1 10240 16 32
+API a->size(c,&s) rc=0
+API a->store(c,b,s) rc=0
+SAVED gelu.cache bytes=160263
+EXIT 0

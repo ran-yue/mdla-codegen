@@ -1,0 +1,124 @@
+{
+  "target": {
+    "soc": "MT6989",
+    "device": "rothko",
+    "android": 14,
+    "adapter": "7.3.2",
+    "adapter_sha256": "9124e150ab2da667ed87f8619dc3c9282ad6a87772aa8e201b80f8fa4e7e6ec9"
+  },
+  "model_0_raw_dla_sha256": "d388180b132faed3a09222beb19763103f073cd1e27a52cb57cb42b87fd028bf",
+  "model_1_raw_dla_sha256": "c40b998c78812aaaa4ccbfa99d181bc47e78b134699db512217fa68190ff8c3d",
+  "samples_bin_sha256": "4ce2486ebbe602920e4497e8b28b79c80cd9c5466a6835b5afc41630751e18f1",
+  "golden": [
+    {
+      "input_sha256": "11b546f3f95455677e90f86c99252bc041e8a7df467739b3c988e406bf391776",
+      "external_gelu_sha256": "68026361b959fdf248d0683c86ad70fd06ecd0e997903391d80c36d9bcde916e",
+      "expected_sha256": "1fa2ee1a7992dc40a192a57657dbed238d2466ffd149f7736564ab293b705ccc",
+      "tile_sha256": [
+        "d978e2d10a64271f05ad678335f6d75cef34ea35ff3163ecec7b312e9686778c",
+        "02ad067d55a2c3944e881f47e99235c792ac4dcd3cb6422918603472265cfa7b",
+        "bf0709e077a1712c432a39d7b8ac04e6e59693b112a250c4365766e431d7004c",
+        "2b8779cfcabd7a58c4ab12cca8b502818da142938374558f3b53e88677754642"
+      ],
+      "row_indices_sha256": "e1ac0212b1d22d065be2e88f6791128e13bdbece3aadef1eb91be2688a1020f2"
+    },
+    {
+      "input_sha256": "3125ff29577917d33613db56294e7dc5d84cf83c5ed77c50bd18bc9659f03bd2",
+      "external_gelu_sha256": "2db3a0d5fcca77d32710fc34b3978f22ed260e1bb934f2c99181ee59c0458cd1",
+      "expected_sha256": "3bff1f937e2f427029dbefb207553b58d8ca7a58d0c54bc8c32549f7de38fc16",
+      "tile_sha256": [
+        "2b719b0295ba5a6a31d67053952d6b985b762b667894db8be989f59652c82f21",
+        "9d5e6534dd6ff37cea497ce59416712b79ea98bd81b479a8a623589eb19a3213",
+        "6e3dabd0b2e715a8f3d6477ae38f99494ef6e2a94432c011713dad9214b5427a",
+        "85a188d98eb57f50948e430773647aa3043bcc7ea0e28907018b2388ed4718e8"
+      ],
+      "row_indices_sha256": "b197ac4be38019923c227731e77a4452ba66de725d4da915326444bd8d007648"
+    }
+  ],
+  "logged_timing": {
+    "rounds": [
+      [
+        0,
+        0,
+        32106846,
+        33552000
+      ],
+      [
+        0,
+        1,
+        15131769,
+        16786384
+      ],
+      [
+        1,
+        1,
+        15306385,
+        16608000
+      ],
+      [
+        1,
+        0,
+        32906077,
+        34254692
+      ],
+      [
+        2,
+        0,
+        33698461,
+        35187077
+      ],
+      [
+        2,
+        1,
+        15603462,
+        17048308
+      ],
+      [
+        3,
+        1,
+        15397538,
+        16697769
+      ],
+      [
+        3,
+        0,
+        33046077,
+        34492000
+      ],
+      [
+        4,
+        0,
+        33349231,
+        34859615
+      ],
+      [
+        4,
+        1,
+        15546231,
+        16859077
+      ],
+      [
+        5,
+        1,
+        15672846,
+        17189770
+      ],
+      [
+        5,
+        0,
+        34582538,
+        37500308
+      ]
+    ],
+    "single": {
+      "compute_ms": 33.197654,
+      "wall_ms": 34.6758075
+    },
+    "four": {
+      "compute_ms": 15.4718845,
+      "wall_ms": 16.8227305
+    },
+    "speedup_compute": 2.1456761779730193,
+    "speedup_wall": 2.061247280873934
+  }
+}

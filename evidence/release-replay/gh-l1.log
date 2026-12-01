@@ -1,0 +1,76 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P15 role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=P15 role=out index=0 bytes=20971520 dims=1,1,4096,2560
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=GELU role=in index=0 bytes=5242880 dims=1,10240,16,32
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=GELU role=out index=0 bytes=5242880 dims=1,10240,16,32
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P10 role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P10 role=in index=1 bytes=20971520 dims=1,1,4096,2560
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=P10 role=out index=0 bytes=5242880 dims=1,1,4096,640
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=0 kind=verify sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=15363462 gate_ns=119279384 tail_ns=18216308 wall_ns=159175077
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=1 kind=verify sample=1 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=14012846 gate_ns=121146154 tail_ns=20788692 wall_ns=157915308
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=2 kind=timed sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=15686846 gate_ns=123794769 tail_ns=19817462 wall_ns=161189846
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=3 kind=timed sample=1 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=15806462 gate_ns=129043461 tail_ns=19505847 wall_ns=166621846
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=4 kind=timed sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=16968000 gate_ns=127622769 tail_ns=19166846 wall_ns=167120385
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=5 kind=timed sample=1 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=16011692 gate_ns=136081846 tail_ns=21189231 wall_ns=175648307
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=6 kind=timed sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=16615923 gate_ns=128388616 tail_ns=19088000 wall_ns=166809308
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=7 kind=timed sample=1 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=17859769 gate_ns=129552539 tail_ns=17956307 wall_ns=168253000
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=8 kind=timed sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=17025923 gate_ns=132988539 tail_ns=18730230 wall_ns=171381538
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=9 kind=timed sample=1 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=15766077 gate_ns=129988077 tail_ns=24123615 wall_ns=173393539
+EXIT 0

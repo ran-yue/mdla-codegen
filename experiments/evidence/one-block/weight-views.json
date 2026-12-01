@@ -1,0 +1,53 @@
+{
+  "relocation_check": [
+    {
+      "core": 0,
+      "copy_destination_views": [
+        20
+      ],
+      "consumer_weight_views": [
+        20
+      ]
+    },
+    {
+      "core": 1,
+      "copy_destination_views": [],
+      "consumer_weight_views": [
+        20
+      ]
+    },
+    {
+      "core": 2,
+      "copy_destination_views": [],
+      "consumer_weight_views": [
+        20
+      ]
+    },
+    {
+      "core": 3,
+      "copy_destination_views": [],
+      "consumer_weight_views": [
+        20
+      ]
+    }
+  ],
+  "l1_view": {
+    "id": 20,
+    "offset": 7172,
+    "record_bytes": 166,
+    "declared_bytes": 3276800,
+    "buffer_id": 0,
+    "shape_vector_a": [
+      640,
+      1,
+      1,
+      2560
+    ],
+    "shape_vector_b": [
+      640,
+      1,
+      1,
+      2560
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "device": "rothko",
+  "android": 14,
+  "adapter": "7.3.2",
+  "selinux": "Enforcing",
+  "invocation": "adb shell",
+  "ndk": "27.2.12479018",
+  "build_sha256": {
+    "compile_tail": "6b395f5cd1b5694fd74a5b00fab85aa2b1731a2516e161509025cd955df5d05a",
+    "pair_codegen": "8e6b3a0a94902d4107634e78808354e8964f2696815f35163086413d43361d06",
+    "paired_tail": "20d9d8cb8b9f1b7d903dfecac92c702e75ac434e2e58617f3c8bac5e63d6fcec",
+    "pipeline": "86b9f677af46f80b9c05ae2eb96b21debf6bd1b68ba23a020412a4a6c3467186",
+    "tiled_probe": "acbb26a5373605f541d36e5cde0990ef060784c938e1dd496379caa554ec076b"
+  },
+  "returns": {
+    "gh-return/GH-output-0.bin": {
+      "sha256": "1fa2ee1a7992dc40a192a57657dbed238d2466ffd149f7736564ab293b705ccc",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-0-sample-0.u16le.gz"
+    },
+    "gh-return/GH-output-1.bin": {
+      "sha256": "3bff1f937e2f427029dbefb207553b58d8ca7a58d0c54bc8c32549f7de38fc16",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-0-sample-1.u16le.gz"
+    },
+    "pair-return/pair-0-output-0.bin": {
+      "sha256": "1fa2ee1a7992dc40a192a57657dbed238d2466ffd149f7736564ab293b705ccc",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-0-sample-0.u16le.gz"
+    },
+    "pair-return/pair-0-output-1.bin": {
+      "sha256": "3bff1f937e2f427029dbefb207553b58d8ca7a58d0c54bc8c32549f7de38fc16",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-0-sample-1.u16le.gz"
+    },
+    "pair-return/pair-1-output-0.bin": {
+      "sha256": "1fa2ee1a7992dc40a192a57657dbed238d2466ffd149f7736564ab293b705ccc",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-1-sample-0.u16le.gz"
+    },
+    "pair-return/pair-1-output-1.bin": {
+      "sha256": "3bff1f937e2f427029dbefb207553b58d8ca7a58d0c54bc8c32549f7de38fc16",
+      "bytes": 5242880,
+      "archived_copy": "evidence/aot40/model-1-sample-1.u16le.gz"
+    },
+    "gelu-return/sample0.bin": {
+      "sha256": "0b1bbb70c5c0a2eaeb60129d8e5845d9c729c93b7d906926b7329213f7b71e38",
+      "bytes": 5242880,
+      "archived_copy": "experiments/evidence/gelu/domain-0.u16le.gz"
+    },
+    "gelu-return/sample1.bin": {
+      "sha256": "e70563de4d12b40be4e5df0d0d77da3daa2cfeaa050a41eef54786bf1353ddc9",
+      "bytes": 5242880,
+      "archived_copy": "experiments/evidence/gelu/domain-1.u16le.gz"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "CFG_FLOW": {
+    "act_w": {
+      "word": 3,
+      "shift": 0,
+      "width": 16
+    },
+    "first_tile_w": {
+      "word": 6,
+      "shift": 0,
+      "width": 16
+    }
+  },
+  "CFLD_CFG": {},
+  "CBLD_CFG": {},
+  "CBLD_ACT": {
+    "pitch_h": {
+      "word": 4,
+      "shift": 0,
+      "width": 32
+    },
+    "pitch_w": {
+      "word": 5,
+      "shift": 0,
+      "width": 32
+    }
+  },
+  "CBLD_WT": {},
+  "CONV_CFG": {},
+  "STE_CFG": {
+    "act_pitch_h": {
+      "word": 8,
+      "shift": 0,
+      "width": 32
+    },
+    "act_pitch_w": {
+      "word": 9,
+      "shift": 0,
+      "width": 32
+    },
+    "s2b_pitch_h": {
+      "word": 13,
+      "shift": 0,
+      "width": 32
+    }
+  }
+}

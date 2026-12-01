@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.gz binary
+*.dla binary
+*.log -text -eol whitespace=cr-at-eol
+evidence/aot40/app-context.txt -text -eol whitespace=cr-at-eol
+experiments/evidence/** -text -eol whitespace=cr-at-eol

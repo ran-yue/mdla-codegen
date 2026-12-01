@@ -1,0 +1,49 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->restore(&p->model,&p->compilation,p->payload,len) rc=0
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P15 role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=P15 role=out index=0 bytes=20971520 dims=1,1,4096,2560
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=GELU role=in index=0 bytes=5242880 dims=1,10240,16,32
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=GELU role=out index=0 bytes=5242880 dims=1,10240,16,32
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P10 role=in index=0 bytes=5242880 dims=1,1,4096,640
+API a->inSize(c,index,&n) rc=0
+API a->inDims(c,index,d) rc=0
+PORT stage=P10 role=in index=1 bytes=20971520 dims=1,1,4096,2560
+API a->outSize(c,index,&n) rc=0
+API a->outDims(c,index,d) rc=0
+PORT stage=P10 role=out index=0 bytes=5242880 dims=1,1,4096,640
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbAlloc(&d,&b->handle) rc=0
+API a->memory(b->handle,&b->memory) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+API a->ahbLock(b->handle,direction==2?3:0x30,-1,0,&mapped) rc=0
+GH pass=0 kind=profile sample=0 elements=2621440 mismatches=0 first=0 got=3145 want=3145 chunks=4 pre_ns=15642385 gate_ns=135905615 tail_ns=34293154 wall_ns=188973769
+EXIT 0

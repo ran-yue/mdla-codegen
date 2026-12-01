@@ -1,0 +1,28 @@
+API a->version(v) rc=0
+VERSION 7.3.2
+API a->count(&n) rc=0
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 0 mtk-gpu
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 1 mtk-dsp
+API a->deviceAt(i,&d) rc=0
+API a->deviceName(d,&s) rc=0
+DEVICE 2 mtk-mdla
+SELECT mtk-mdla
+API a.restore(&m,&c,cache,n) rc=0
+API a.inSize(c,0,&padded) rc=0
+API a.inDims(c,0,dims) rc=0
+PORT 0 1048576 1 1 32768 32
+API a.outSize(c,0,&padded) rc=0
+API a.outDims(c,0,dims) rc=0
+PORT 1 1048576 1 1 32768 32
+API a.exec(c,&e) rc=0
+API a.input(e,0,0,input,sz) rc=0
+API a.output(e,0,0,result,sz) rc=0
+API a.compute(e) rc=0
+DOMAIN order=0 elements=63488 mismatches=405240 first=0100 got=0180 want=0080 computes_ns=11819000
+TILE_AUDIT total_elements_checked=524288 distinct_finite_inputs=63488
+REJECT !errors
+EXIT 1

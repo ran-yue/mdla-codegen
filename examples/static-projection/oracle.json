@@ -1,0 +1,33 @@
+{
+  "seed": "9488e4d57a868d7633d201fd08585c93cdea59463642b03ff1feee512df36948",
+  "logical_weights": "f03723a50abe99f4cecec9eb1f2b28497818032a701dd640da5211af0c79f72f",
+  "packed_weights": "a95b4f2252ca943786302b0a3e0119c8ca5009f8b95bd0f970f766cc6cdc5de8",
+  "programs": {
+    "Q-ON": {
+      "symbolic_sha256": "9f2fae3db3d12ecb77735f7f14a9fbed90accf03fc42cf97105ae11c699978e4",
+      "bound_sha256": "d902648caace30006fbcdf23ddcd8b20923d219055c18ab5e2dd67dee6e0c1e1",
+      "view_renaming": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "weight_relocation_word": 233701376
+    },
+    "Q-OFF": {
+      "symbolic_sha256": "8ebf96c0ef163301a9bb6e839d1f4465f91c47a09c0c1a662f13e6bbf614960a",
+      "bound_sha256": "ea3506fbc70ee6b1c801928ce731a554299a584cae7d8c60676dacaf0eaefc9e",
+      "view_renaming": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weight_relocation_word": 233177088
+    }
+  },
+  "device_output_sha256": [
+    "ea3beb91c03728ece53d42d919f9d7605b94456192e83c8710471c5aff6f5c18",
+    "0b8555350a9f173f7e2e553673f62b8e39e0283b8f0990a762534e324f5a56c1"
+  ]
+}

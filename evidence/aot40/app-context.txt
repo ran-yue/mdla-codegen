@@ -1,0 +1,7 @@
+adapter_sha256=9124e150ab2da667ed87f8619dc3c9282ad6a87772aa8e201b80f8fa4e7e6ec9
+device=rothko
+fingerprint=Redmi/rothko/rothko:14/UP1A.231005.007/V816.0.27.0.UNNCNXM:user/release-keys
+pid=30220
+
+Original logcat entry for this app process
+12-01 20:10:44.875 30220 30220 W nima.dlagraph40: type=1400 audit(0.0:762328): avc:  denied  { read } for  name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=507 scontext=u:r:untrusted_app_32:s0:c73,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.anima.dlagraph40
